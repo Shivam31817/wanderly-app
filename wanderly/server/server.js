@@ -6,7 +6,9 @@ const connectDB = require('./config/db');
 const { notFound, errorHandler } = require('./middleware/error');
 
 const app = express();
-app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173' }));
+app.use(cors({
+    origin: ['http://localhost:5173', 'https://boisterous-queijadas-883dab.netlify.app']
+}));
 app.use(express.json({ limit: '1mb' }));
 if (process.env.NODE_ENV !== 'test') app.use(morgan('dev'));
 
