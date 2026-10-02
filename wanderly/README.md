@@ -1,6 +1,6 @@
 # Wanderly: AI Travel & Tourism Platform (MERN)
 
-MSc IT final-year project. MongoDB, Express, React (Vite) and Node.js, with four AI features.
+A project with MongoDB, Express, React (Vite) and Node.js, with four AI features.
 
 ## Features
 - JWT authentication with user and admin roles
