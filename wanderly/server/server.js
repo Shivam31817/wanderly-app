@@ -7,7 +7,7 @@ const { notFound, errorHandler } = require('./middleware/error');
 
 const app = express();
 app.use(cors({
-    origin: ['http://localhost:5173', 'https://boisterous-queijadas-883dab.netlify.app']
+    origin: ['http://localhost:5173', 'https://boisterous-queijadas-883dab.netlify.app', 'https://graceful-taffy-a023cb.netlify.app']
 }));
 app.use(express.json({ limit: '1mb' }));
 if (process.env.NODE_ENV !== 'test') app.use(morgan('dev'));

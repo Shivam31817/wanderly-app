@@ -170,3 +170,10 @@ table { width: 100%; border-collapse: collapse; font-size: .92rem; } th, td { te
   .pass { flex-direction: column; } .pass-field { flex: none; border-left: 0; border-top: 2px dashed var(--line); } .pass-main { border-top: 0; } .pass-go { border-radius: 0 0 16px 16px; padding: .9rem; }
   .bar-row { grid-template-columns: 80px 1fr 70px; }
 }
+/* ===== Destination images ===== */
+.cover { background: linear-gradient(135deg, var(--lagoon) 0%, var(--ink) 100%); } /* shows if an image fails to load */
+.cover img { transition: transform .35s ease; }
+.card:hover .cover img { transform: scale(1.05); }
+.cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(15, 42, 58, .55), transparent 55%); pointer-events: none; }
+.chip-float, .match { z-index: 2; }
+.cover-tall img { object-position: center 40%; }

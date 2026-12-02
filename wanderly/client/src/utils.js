@@ -1,5 +1,6 @@
 export const inr = (n) => '₹' + Number(n || 0).toLocaleString('en-IN');
-
+export const errMsg = (err) =>
+  err?.response?.data?.message || err?.message || 'Something went wrong';
 export const CATEGORIES = ['beach', 'mountain', 'city', 'heritage', 'adventure', 'wildlife', 'wellness'];
 
 // Cover colours per category (used when a destination has no image URL)
